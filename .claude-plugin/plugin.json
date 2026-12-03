@@ -2,6 +2,9 @@
   "name": "grokbot-webhook",
   "version": "0.1.0",
   "description": "Hand public X (Twitter) lookups to a local Grok Bot through a webhook routine",
-  "author": { "name": "Raunak" },
+  "author": { "name": "Raunak Gurud", "url": "https://github.com/raunakgurud09" },
+  "homepage": "https://github.com/raunakgurud09/grokbot-webhook-skill",
+  "repository": "https://github.com/raunakgurud09/grokbot-webhook-skill",
+  "license": "MIT",
   "keywords": ["grok", "x", "twitter", "webhook"]
 }

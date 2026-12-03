@@ -2,6 +2,12 @@
   "name": "grokbot-webhook-skill",
   "version": "0.1.0",
   "description": "Agent skill that hands public X (Twitter) lookups to a local Grok Bot through a webhook routine",
+  "license": "MIT",
+  "author": "Raunak Gurud",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raunakgurud09/grokbot-webhook-skill.git"
+  },
   "private": true,
   "type": "module",
   "engines": {

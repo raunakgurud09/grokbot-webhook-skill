@@ -100,3 +100,7 @@ Remove the skill or plugin, delete `~/.grokbot-webhook`, and delete the routine 
 ## Credit
 
 An English TypeScript rewrite of [Eriice/grokbot-webhook-skill](https://github.com/Eriice/grokbot-webhook-skill), which designed the webhook-and-reply flow.
+
+## License
+
+[MIT](LICENSE)
