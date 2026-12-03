@@ -1,5 +1,7 @@
 # grokbot-webhook
 
+[![CI](https://github.com/raunakgurud09/grokbot-webhook-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/raunakgurud09/grokbot-webhook-skill/actions/workflows/ci.yml)
+
 An agent skill that lets Claude Code (or any agent that can run shell commands) hand public X (Twitter) lookups to the Grok Bot desktop app on your machine.
 
 The agent POSTs a task to a webhook-triggered Grok Bot routine. Grok Bot does the search, then runs a local command that writes the answer to a file, and the agent picks it up.
