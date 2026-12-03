@@ -1,0 +1,11 @@
+{
+  "name": "grokbot-webhook",
+  "owner": { "name": "Raunak" },
+  "plugins": [
+    {
+      "name": "grokbot-webhook",
+      "source": "./",
+      "description": "Hand public X (Twitter) lookups to a local Grok Bot through a webhook routine"
+    }
+  ]
+}

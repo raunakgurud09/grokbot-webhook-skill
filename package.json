@@ -1,0 +1,19 @@
+{
+  "name": "grokbot-webhook-skill",
+  "version": "0.1.0",
+  "description": "Agent skill that hands public X (Twitter) lookups to a local Grok Bot through a webhook routine",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"tests/**/*.test.ts\"",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.0",
+    "typescript": "^5.8.0"
+  }
+}

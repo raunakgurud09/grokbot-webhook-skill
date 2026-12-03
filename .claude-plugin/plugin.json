@@ -1,0 +1,7 @@
+{
+  "name": "grokbot-webhook",
+  "version": "0.1.0",
+  "description": "Hand public X (Twitter) lookups to a local Grok Bot through a webhook routine",
+  "author": { "name": "Raunak" },
+  "keywords": ["grok", "x", "twitter", "webhook"]
+}
